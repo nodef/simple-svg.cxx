@@ -1,0 +1,25 @@
+{
+  "name": "simple-svg.cxx",
+  "version": "1.0.0",
+  "description": "Easy to use SVG library for C++ (fork of legacy Google code project archive); Adi Shavit (2015).",
+  "keywords": [
+    "c++",
+    "library",
+    "svg",
+    "graphics",
+    "vector",
+    "image",
+    "drawing",
+    "shapes"
+  ],
+  "homepage": "https://github.com/nodef/simple-svg.cxx#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/simple-svg.cxx/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/simple-svg.cxx.git"
+  },
+  "license": "BSD-3-Clause",
+  "main": "simple-svg.h"
+}
